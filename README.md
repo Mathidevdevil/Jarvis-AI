@@ -1,4 +1,4 @@
 # Jarvis-AI
 personal assistant 
 Voice commands 
-assistant personal task
+ai assistant personal task
